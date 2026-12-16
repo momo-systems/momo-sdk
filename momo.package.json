@@ -1,0 +1,39 @@
+{
+  "$schema": "../momo-engine/docs/contracts/momo.package.schema.json",
+  "id": "momo-sdk",
+  "name": "Momo SDK",
+  "version": "0.1.0",
+  "kind": "sdk",
+  "owner": "momo-systems",
+  "requires": {},
+  "optionalRequires": [],
+  "rust": null,
+  "ui": {
+    "entry": "src/index.ts",
+    "exports": [
+      "MomoUiModule",
+      "NavEntry",
+      "GameShape",
+      "formatsFor",
+      "call",
+      "mockHost"
+    ]
+  },
+  "assets": null,
+  "contributes": {
+    "modules": [],
+    "panes": [],
+    "extensions": []
+  },
+  "public": null,
+  "content": null,
+  "website": null,
+  "skills": null,
+  "docs": null,
+  "registry": null,
+  "standalone": false,
+  "build": {
+    "test": null,
+    "lint": null
+  }
+}
